@@ -35,7 +35,7 @@ allprojects {
         commonsLangVersion = '3.12.0'
         gltfVersion = '2.2.1'
         args4jVersion = '2.33'
-        pf4jVersion = '3.13.0'
+        pf4jVersion = '3.16.1'
         lwjgl3Version = "3.3.3" // For MeshOptimizer
 
         ktxVersion = '1.13.1-rc1'
